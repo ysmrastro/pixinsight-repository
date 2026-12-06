@@ -10,8 +10,8 @@ Custom scripts and tools for PixInsight.
 <div markdown="0">
 <div class="script-cards-row">
   <a href="{{ site.baseurl }}/manual-image-solver/en/" class="script-card">
-    <img src="{{ site.baseurl }}/assets/images/manual-image-solver/05_stars_registered.jpg" alt="Manual Image Solver">
-    <h3>Manual Image Solver</h3>
+    <img src="{{ site.baseurl }}/assets/images/manual-image-solver/05_stars_registered.jpg" alt="StarPinWCS">
+    <h3>StarPinWCS</h3>
     <p>A manual plate solving tool. Select stars from a built-in catalog to obtain a WCS solution when automatic solvers fail.</p>
   </a>
   <a href="{{ site.baseurl }}/meteor-composer/en/" class="script-card">

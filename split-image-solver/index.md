@@ -21,4 +21,4 @@ PixInsight のインストール先にある `src/scripts/SplitImageSolver` フ�
 
 - 通常の画角の画像: PixInsight 標準の **ImageSolver**
 - 位置の手がかりがない画像: PixInsight 1.9.6 以降の **BlindSolver**
-- 自動ソルブが失敗する画像: [Manual Image Solver](../manual-image-solver/)
+- 自動ソルブが失敗する画像: [StarPinWCS](../manual-image-solver/)

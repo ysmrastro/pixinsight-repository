@@ -1,7 +1,7 @@
 main:
   - title: "Home"
     url: /
-  - title: "Manual Image Solver"
+  - title: "StarPinWCS"
     url: /manual-image-solver/
   - title: "Meteor Composer"
     url: /meteor-composer/
