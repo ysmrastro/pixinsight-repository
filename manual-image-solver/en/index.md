@@ -54,9 +54,9 @@ When automatic plate solving with astrometry.net or PixInsight's ImageSolver fai
 
 It was renamed to **StarPinWCS** in 3.0.0 so that it cannot be confused with PixInsight's ImageSolver. The menu entry is now **Script > ysmrastro > StarPinWCS**. The update repository no longer distributes ManualImageSolver, and PixInsight does not remove an installed copy by itself. Delete the `src/scripts/ManualImageSolver` folder inside the PixInsight installation folder (on macOS, usually `/Applications/PixInsight/src/scripts/ManualImageSolver`) and restart PixInsight. Your saved session is kept.
 
-## External program and network
+## Network
 
-The only external program is `curl`, started when you press **Search** to look up an object name through CDS Sesame. The connection is HTTPS only, and the only thing sent is the object name you typed. The package includes `README.txt`, which lists every external program, network connection and file the script uses.
+No external program is started. **Search** looks up an object name through CDS Sesame using PixInsight's own network transfer object. The connection is HTTPS only, and the only thing sent is the object name you typed. The package includes `README.txt`, which lists every network connection and file the script uses.
 
 ## Usage
 

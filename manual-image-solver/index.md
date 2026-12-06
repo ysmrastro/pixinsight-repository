@@ -54,9 +54,9 @@ astrometry.net や PixInsight の ImageSolver による自動プレートソル�
 
 PixInsight の ImageSolver と紛らわしいため、3.0.0 で **StarPinWCS** に改名しました。メニューは **Script > ysmrastro > StarPinWCS** です。更新リポジトリは旧 ManualImageSolver を配信しなくなりましたが、PixInsight は入っているものを自動では消しません。PixInsight のインストール先の `src/scripts/ManualImageSolver` フォルダ（macOS では通常 `/Applications/PixInsight/src/scripts/ManualImageSolver`）を削除し、再起動してください。保存してあった作業は引き継がれます。
 
-## 外部プログラムと通信
+## 通信
 
-外部プログラムは `curl` だけで、**Search** で天体名を CDS Sesame に問い合わせるときに起動します。通信は HTTPS のみで、送るのは入力した天体名だけです。パッケージに同梱の `README.txt` に、外部プログラム・通信先・書き込むファイルをすべて書いてあります。
+外部プログラムは起動しません。**Search** は PixInsight 自身の通信機能で、天体名を CDS Sesame に問い合わせます。通信は HTTPS のみで、送るのは入力した天体名だけです。パッケージに同梱の `README.txt` に、通信先と書き込むファイルをすべて書いてあります。
 
 ## 使い方
 
