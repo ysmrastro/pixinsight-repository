@@ -22,11 +22,6 @@ https://ysmrastro.github.io/pixinsight-scripts/
     <h3>Manual Image Solver</h3>
     <p>手動プレートソルブツール。自動ソルブが失敗した画像に対し、組み込みカタログから星を選択して WCS を取得します。</p>
   </a>
-  <a href="{{ site.baseurl }}/split-image-solver/" class="script-card">
-    <img src="{{ site.baseurl }}/assets/images/split-image-solver/main-dialog.jpg" alt="Split Image Solver">
-    <h3>Split Image Solver</h3>
-    <p>広角星野写真を分割してプレートソルブし、WCS を統合して元画像に適用します。ImageSolver では対応できない超広角画像の SPCC 実行に対応。</p>
-  </a>
   <a href="{{ site.baseurl }}/meteor-composer/" class="script-card">
     <img src="{{ site.baseurl }}/assets/images/meteor-composer/card.jpg" alt="Meteor Composer">
     <h3>Meteor Composer</h3>

@@ -14,11 +14,6 @@ Custom scripts and tools for PixInsight.
     <h3>Manual Image Solver</h3>
     <p>A manual plate solving tool. Select stars from a built-in catalog to obtain a WCS solution when automatic solvers fail.</p>
   </a>
-  <a href="{{ site.baseurl }}/split-image-solver/en/" class="script-card">
-    <img src="{{ site.baseurl }}/assets/images/split-image-solver/main-dialog.jpg" alt="Split Image Solver">
-    <h3>Split Image Solver</h3>
-    <p>Splits wide-angle astrophotos into tiles, plate-solves each tile, and integrates the WCS solutions into the full image. Enables SPCC on ultra-wide-angle images that ImageSolver cannot handle.</p>
-  </a>
   <a href="{{ site.baseurl }}/meteor-composer/en/" class="script-card">
     <img src="{{ site.baseurl }}/assets/images/meteor-composer/card.jpg" alt="Meteor Composer">
     <h3>Meteor Composer</h3>
