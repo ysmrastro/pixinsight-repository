@@ -1,11 +1,11 @@
 ---
 layout: single
-title: "Manual Image Solver"
+title: "StarPinWCS"
 ---
 
 [English](en/) \| [GitHub リポジトリ](https://github.com/ysmr3104/manual-image-solver)
 
-手動プレートソルブツール。画像上の星をユーザーが手動で同定し、TAN（gnomonic）投影の WCS（World Coordinate System）を算出して画像に適用します。
+**StarPinWCS**（2.0.1 までの名前は Manual Image Solver）は手動プレートソルブツールです。画像上の星をユーザーが手動で同定し、TAN（gnomonic）投影の WCS（World Coordinate System）を算出して画像に適用します。
 
 ## 概要
 
@@ -48,13 +48,21 @@ astrometry.net や PixInsight の ImageSolver による自動プレートソル�
 1. このリポジトリを clone またはダウンロード
 2. PixInsight で **Script > Feature Scripts...** を開く
 3. **Add** → `manual-image-solver/javascript/` ディレクトリを選択
-4. **Done** で閉じる → **Script > Astrometry > ManualImageSolver** がメニューに追加される
+4. **Done** で閉じる → **Script > ysmrastro > StarPinWCS** がメニューに追加される
+
+## 旧 ManualImageSolver をお使いの方へ
+
+PixInsight の ImageSolver と紛らわしいため、3.0.0 で **StarPinWCS** に改名しました。メニューは **Script > ysmrastro > StarPinWCS** です。更新リポジトリは旧 ManualImageSolver を配信しなくなりましたが、PixInsight は入っているものを自動では消しません。PixInsight のインストール先の `src/scripts/ManualImageSolver` フォルダ（macOS では通常 `/Applications/PixInsight/src/scripts/ManualImageSolver`）を削除し、再起動してください。保存してあった作業は引き継がれます。
+
+## 外部プログラムと通信
+
+外部プログラムは `curl` だけで、**Search** で天体名を CDS Sesame に問い合わせるときに起動します。通信は HTTPS のみで、送るのは入力した天体名だけです。パッケージに同梱の `README.txt` に、外部プログラム・通信先・書き込むファイルをすべて書いてあります。
 
 ## 使い方
 
 ### 1. スクリプトを起動する
 
-PixInsight で対象画像を開き、**Script > Astrometry > ManualImageSolver** を実行します。
+PixInsight で対象画像を開き、**Script > ysmrastro > StarPinWCS** を実行します。
 
 ダイアログが開き、ストレッチ済みの画像プレビューと右側のカタログブラウザパネルが表示されます。
 
