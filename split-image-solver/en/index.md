@@ -9,7 +9,7 @@ title: "Split Image Solver (discontinued)"
 
 ## If you have it installed
 
-Delete the `src/scripts/SplitImageSolver` folder inside your PixInsight installation and restart PixInsight. On macOS the usual location is:
+Installing StarPinWCS 3.1.1 or later through the update system removes an installed copy of SplitImageSolver during the update. If you did not install it that way, delete the `src/scripts/SplitImageSolver` folder inside your PixInsight installation and restart PixInsight. On macOS the usual location is:
 
 ```
 /Applications/PixInsight/src/scripts/SplitImageSolver
