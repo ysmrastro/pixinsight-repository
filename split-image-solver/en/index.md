@@ -21,4 +21,4 @@ After the restart, **Script > Astrometry > SplitImageSolver** disappears from th
 
 - Images with a normal field of view: PixInsight's own **ImageSolver**
 - Images with no position hint: **BlindSolver**, in PixInsight 1.9.6 and later
-- Images that automatic solvers fail on: [StarPinWCS](../../manual-image-solver/en/)
+- Images that automatic solvers fail on: [StarPinWCS](../../star-pin-wcs/en/)

@@ -17,8 +17,8 @@ https://ysmrastro.github.io/pixinsight-scripts/
 
 <div markdown="0">
 <div class="script-cards-row">
-  <a href="{{ site.baseurl }}/manual-image-solver/" class="script-card">
-    <img src="{{ site.baseurl }}/assets/images/manual-image-solver/05_stars_registered.jpg" alt="StarPinWCS">
+  <a href="{{ site.baseurl }}/star-pin-wcs/" class="script-card">
+    <img src="{{ site.baseurl }}/assets/images/star-pin-wcs/05_stars_registered.jpg" alt="StarPinWCS">
     <h3>StarPinWCS</h3>
     <p>手動プレートソルブツール。自動ソルブが失敗した画像に対し、組み込みカタログから星を選択して WCS を取得します。</p>
   </a>
