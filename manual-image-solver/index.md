@@ -52,7 +52,7 @@ astrometry.net や PixInsight の ImageSolver による自動プレートソル�
 
 ## 旧 ManualImageSolver をお使いの方へ
 
-PixInsight の ImageSolver と紛らわしいため、3.0.0 で **StarPinWCS** に改名しました。メニューは **Script > ysmrastro > StarPinWCS** です。更新リポジトリは旧 ManualImageSolver を配信しなくなりましたが、PixInsight は入っているものを自動では消しません。PixInsight のインストール先の `src/scripts/ManualImageSolver` フォルダ（macOS では通常 `/Applications/PixInsight/src/scripts/ManualImageSolver`）を削除し、再起動してください。保存してあった作業は引き継がれます。
+PixInsight の ImageSolver と紛らわしいため、3.0.0 で **StarPinWCS** に改名しました。メニューは **Script > ysmrastro > StarPinWCS** です。更新リポジトリは旧 ManualImageSolver を配信しなくなりました。StarPinWCS 3.1.1 以降を更新で入れると、入っている ManualImageSolver（と、配信を終えた SplitImageSolver）は、更新のときに自動で消えます。更新以外で入れた場合は、PixInsight のインストール先の `src/scripts/ManualImageSolver` フォルダ（macOS では通常 `/Applications/PixInsight/src/scripts/ManualImageSolver`）を削除し、再起動してください。保存してあった作業は引き継がれます。
 
 ## 通信
 

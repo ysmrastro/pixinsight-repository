@@ -52,7 +52,7 @@ When automatic plate solving with astrometry.net or PixInsight's ImageSolver fai
 
 ## If you have the old ManualImageSolver
 
-It was renamed to **StarPinWCS** in 3.0.0 so that it cannot be confused with PixInsight's ImageSolver. The menu entry is now **Script > ysmrastro > StarPinWCS**. The update repository no longer distributes ManualImageSolver, and PixInsight does not remove an installed copy by itself. Delete the `src/scripts/ManualImageSolver` folder inside the PixInsight installation folder (on macOS, usually `/Applications/PixInsight/src/scripts/ManualImageSolver`) and restart PixInsight. Your saved session is kept.
+It was renamed to **StarPinWCS** in 3.0.0 so that it cannot be confused with PixInsight's ImageSolver. The menu entry is now **Script > ysmrastro > StarPinWCS**. The update repository no longer distributes ManualImageSolver. Installing StarPinWCS 3.1.1 or later through the update system removes an installed copy of it (and of the discontinued SplitImageSolver) during the update. If you did not install it that way, delete the `src/scripts/ManualImageSolver` folder inside the PixInsight installation folder (on macOS, usually `/Applications/PixInsight/src/scripts/ManualImageSolver`) and restart PixInsight. Your saved session is kept.
 
 ## Network
 
