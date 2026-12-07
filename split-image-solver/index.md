@@ -21,4 +21,4 @@ StarPinWCS 3.1.1 以降を更新で入れると、入っている SplitImageSolv
 
 - 通常の画角の画像: PixInsight 標準の **ImageSolver**
 - 位置の手がかりがない画像: PixInsight 1.9.6 以降の **BlindSolver**
-- 自動ソルブが失敗する画像: [StarPinWCS](../manual-image-solver/)
+- 自動ソルブが失敗する画像: [StarPinWCS](../star-pin-wcs/)
