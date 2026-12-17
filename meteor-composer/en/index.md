@@ -54,6 +54,7 @@ Verdicts are single keystrokes — `M` (meteor), `N` (not a meteor), `U` (uncert
 - **Trail masks from measured light**: the mask follows the actual spread of the trail's light, so the composite leaves no seam in the background
 - **A frame that does not match the master is not composited silently**: you are told what was measured and asked whether to leave it out, composite it anyway, or stop
 - **Fixed tripod switches coordinate system, not settings**: a long fixed-tripod night runs from detection to composite without a single frame being aligned
+- **Adjustable detection limits (1.3.0 and later)**: the `Detect` row lets you type the minimum elongation (`Elong >=`, default 6.0) and the detection level (`Threshold`, default 5.0 sigma). `Automatic` reads `Elong >=` from the shape distribution of the whole night, within 4.0 to 6.0, so it is never stricter than the default. `Manual` is the default, and if you change nothing the behaviour is the same as before
 - **Interruptible**: detection can be stopped at any point and keeps what it has found
 
 ### Exclusion regions
@@ -202,9 +203,10 @@ Once installed, launch it from **Script > Image Analysis > MeteorComposer** or *
 2. Point **Frames** at the directory of frames — `registered` for sky-referenced, `debayered` for ground-referenced. The first one appears in the preview
 3. Set **Output**. Detection results, verdicts and the composite all go here — **nothing is ever written to the input directory**
 4. Use **Mask** to exclude the landscape if you need to
-5. Run **Run detection**
-6. Judge the candidates one at a time (`M` meteor / `N` not a meteor / `U` uncertain)
-7. Use **Compose...** to pick the background and build the composite — the master light when sky-referenced, one of the `debayered` frames (the middle of the night by default) when ground-referenced
+5. Use **Detect** to change the detection limits if you need to (the defaults are fine)
+6. Run **Run detection**
+7. Judge the candidates one at a time (`M` meteor / `N` not a meteor / `U` uncertain)
+8. Use **Compose...** to pick the background and build the composite — the master light when sky-referenced, one of the `debayered` frames (the middle of the night by default) when ground-referenced
 
 **System locks once there are detection results.** Detection, screening and compositing all have to happen in one coordinate system; switching part way would leave candidates found in one about to be composited in the other. Reset unlocks it.
 
@@ -213,7 +215,7 @@ You can stop part way through screening and pick up again with **Load session...
 ## Troubleshooting
 
 - **Too many candidates**: tick `Hide satellites and aircraft` and raise `Cutoff` to `Standard` or `Strict`. Tightening the cutoff does raise the chance of missing a meteor, so it is worth going through `Loose` once first
-- **A meteor never appears as a candidate**: check that the exclusion mask is not too wide. The excluded area is reported to the console when `Run detection` starts
+- **A meteor never appears as a candidate**: check that the exclusion mask is not too wide. The excluded area is reported to the console when `Run detection` starts. If it is visible in the frame but not picked up, it may be falling short on elongation. Lower `Elong >=` in `Detect` (for example to 5.0) or try `Automatic`. The lower the limit, the more candidates there are to go through
 - **The area around a composited meteor looks wrong**: trail masks are built from the light distribution, so a meteor that spanned an exposure boundary (recorded across two consecutive frames) can leave a seam
 - **A warning appears when I choose ground-referenced**: the directory's own name disagrees with the choice. Using `registered` frames for a ground-referenced composite draws the landscape as an arc; using `debayered` frames for a sky-referenced one places the meteors by pixel rather than by where they were among the stars. It is a warning, not a refusal — carry on if this really is the directory you meant
 - **I want to use an edited image as the ground-referenced background**: **it has to be linear.** The composite matches the frame's brightness to the background across the sky pixels, and a stretched file breaks that. A master light integrated without registering the frames is linear and can be used
